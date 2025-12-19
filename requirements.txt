@@ -1,0 +1,8 @@
+google-generativeai
+chromadb
+tiktoken
+PyPDF2
+streamlit
+python-dotenv
+numpy
+reportlab
